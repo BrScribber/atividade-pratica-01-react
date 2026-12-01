@@ -1,8 +1,8 @@
 function CartaoPerfil() {
-  const nome = "Seu Nome Aqui";
+  const nome = "André Barbosa de Oliveira";
   const curso = "Curso Técnico em Informática";
   const objetivo = "Aprender desenvolvimento front-end moderno com componentes reutilizáveis.";
-  const tecnologias = ["HTML5", "CSS3", "JavaScript", "React JS"];
+  const tecnologias = ["HTML5", "CSS3", "JavaScript", "React JS", "Bootstrap", "Git e GitHub", "Python"];
 
   return (
     <section className="container mb-4">
@@ -34,7 +34,7 @@ function CartaoPerfil() {
               </ul>
 
               <a
-                href="https://github.com/"
+                href="https://github.com/BrScribber"
                 target="_blank"
                 rel="noreferrer"
                 className="btn btn-success"
