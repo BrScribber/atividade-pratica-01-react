@@ -6,7 +6,7 @@ import Rodape from "./components/Rodape.jsx";
 
 function App() {
   return (
-    <div>
+    <div id="top">
       <Cabecalho />
       <CartaoPerfil />
       <Rodape />
